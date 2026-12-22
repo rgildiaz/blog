@@ -27,22 +27,6 @@ export default function Resume() {
           <Link href="https://github.com/rgildiaz">github.com/rgildiaz</Link>
         </div>
       </section>
-      <Section title="Education">
-        <div className={resumeSectionStyles.subsection}>
-          <div className={resumeSectionStyles.subsection_title}>
-            <h3>University of Illinois, Urbana-Champaign</h3>
-            <div>
-              <p>Urbana, IL</p>
-              <p className={resumeSectionStyles.date}>August 2019 - May 2023</p>
-            </div>
-          </div>
-          <div className={resumeSectionStyles.subsection}>
-            <p>B.S. in Information Science, B.A. in Music Technology</p>
-            <p>GPA: 3.68/4.0</p>
-          </div>
-        </div>
-      </Section>
-
       <Section title="Experience">
         <div className={resumeSectionStyles.subsection}>
           <div className={resumeSectionStyles.subsection_title}>
@@ -137,39 +121,28 @@ export default function Resume() {
         </div>
       </Section>
 
-      <Section title="Research">
+      <Section title="Education">
         <div className={resumeSectionStyles.subsection}>
           <div className={resumeSectionStyles.subsection_title}>
-            <h3>
-              <Link href="https://ischool.illinois.edu/research/projects/data-storytelling-toolkit-libraries-dstl">
-                Data Storytelling Toolkit for Libraries
-              </Link>
-            </h3>
-            <p>University of Illinois Urbana-Champaign</p>
+            <h3>University of Illinois Urbana-Champaign</h3>
             <div>
               <p>Urbana, IL</p>
-              <p className={resumeSectionStyles.date}>August 2022 - December 2022</p>
+              <p className={resumeSectionStyles.date}>May 2023</p>
             </div>
           </div>
-          <ul>
-            <li>
-              Performed initial discovery and cleaning of thousands of rows of data from messy public datasets
-              using <strong>Python</strong> and <strong>Pandas</strong>.
-            </li>
-            <li>
-              Built and managed 2 custom dashboards built using <strong>Grafana</strong>, <strong>React</strong>, and <strong>Vega-lite</strong>.
-            </li>
-          </ul>
+          <div className={resumeSectionStyles.subsection}>
+            <p>Bachelor of Science in Information Science</p>
+            <p>Bachelor of Arts in Music Technology</p>
+            <p>3.68 GPA — Dean's List — Graduated with Honors</p>
+          </div>
         </div>
       </Section>
 
       <Section title="Skills">
-        <p><strong>Languages:</strong> Python, SQL, JavaScript, TypeScript, HTML/CSS, Java, Rust, C++</p>
-        <p><strong>Frameworks:</strong> Django, Flask, FastAPI, React, Node.js, Next.js</p>
-        <p><strong>Developer Tools:</strong> Git, CI/CD (Github Actions), Linux, Docker, Ansible</p>
-        <p><strong>Cloud Technology:</strong> Terraform, AWS, Redshift, Google Cloud, Vertex AI, BigQuery</p>
-        <p><strong>Observability:</strong> Grafana, OpenTelemetry, DataDog</p>
-        <p><strong>Other:</strong> System Design, Software Architecture, Technical Communication, Agile Scrum</p>
+        <p><strong>Backend:</strong> TypeScript, Node.js, NestJS, Python, Django, Go, PostgreSQL, Linux, REST APIs</p>
+        <p><strong>Frontend:</strong> React, Redux, HTML, CSS, UI/UX, Accessible design (a11y)</p>
+        <p><strong>Infrastructure:</strong> AWS, Terraform, Docker, Redis, BullMQ, CI/CD, GitHub Actions, OpenTelemetry, Ansible</p>
+        <p><strong>AI:</strong> LLM APIs (Anthropic, Gemini/Vertex AI), RAG, voice AI (Cartesia, Phonic)</p>
       </Section>
 
     </Layout>
