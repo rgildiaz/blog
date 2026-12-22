@@ -20,9 +20,10 @@ export default function Resume() {
       </Head>
       <section className={resumeSectionStyles.title_block}>
         <h1>Rafael Gil Diaz</h1>
+        <div>New York, NY</div>
         <div>
           <Link href="mailto:rfgildiaz@gmail.com">rfgildiaz@gmail.com</Link> |{" "}
-          <Link href="https://linkedin.com/in/rafael-gil-diaz">linkedin.com/in/rafael-gil-diaz</Link> |{" "}
+          <Link href="https://linkedin.com/in/rgildiaz">linkedin.com/in/rgildiaz</Link> |{" "}
           <Link href="https://github.com/rgildiaz">github.com/rgildiaz</Link>
         </div>
       </section>

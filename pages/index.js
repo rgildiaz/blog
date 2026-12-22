@@ -35,7 +35,7 @@ export default function Home({ allPostsData }) {
         <p>Contact me: {" "}
         <br />
           <Link href="mailto:rfgildiaz@gmail.com">rfgildiaz@gmail.com</Link>{" | "}
-          <Link href="https://linkedin.com/in/rafael-gil-diaz">LinkedIn</Link>
+          <Link href="https://linkedin.com/in/rgildiaz">LinkedIn</Link>
         </p>
       </section>
       <section id="blog">
