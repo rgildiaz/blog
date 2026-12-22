@@ -46,45 +46,78 @@ export default function Resume() {
       <Section title="Experience">
         <div className={resumeSectionStyles.subsection}>
           <div className={resumeSectionStyles.subsection_title}>
-            <h3>Software Engineer II</h3>
-            <p>PMG Worldwide</p>
+            <h3>Founding Engineer</h3>
+            <p><Link href="https://achilleshr.com">AchillesHR</Link></p>
             <div>
-              <p>Dallas, TX</p>
-              <p className={resumeSectionStyles.date}>August 2024 - Present</p>
+              <p>New York, NY</p>
+              <p className={resumeSectionStyles.date}>November 2025 - December 2026</p>
             </div>
           </div>
           <ul>
-            <li>Modernized team development standards, refactoring several client-facing tools written in <strong>Python</strong> to
-              integrate industry-standard developer tooling such as <strong>uv</strong>, <strong>ruff</strong>, <strong>GitHub Actions</strong>,
-              and <strong>DataDog</strong> in order to prepare for successful future maintenance and observability.</li>
-            <li>Acted as a subject matter expert on <strong>Python</strong> and <strong>Git</strong>, mentoring other team members, consulting peers on
-              technical questions, and leading several internal technical training sessions.</li>
-            <li>Designed and managed <strong>AWS</strong> and <strong>Google Cloud</strong> infrastructure for multiple team projects, developing
-              several reusable <strong>Terraform</strong> modules in the process for future use.</li>
+            <li>
+              Designed, shipped, and scaled our internal employment advertising platform integrated with <strong>Meta Ads</strong>,
+              supporting one-click ad creative generation using the <strong>Google Gemini</strong> and <strong>Anthropic</strong> APIs.
+              Drove 1,400+ applications and 1,000+ leads across 14 clients, saving the operations team 20+ hours/week.
+            </li>
+            <li>
+              Shared ownership of our text AI screening system (1,000+ candidates/week), implementing fixes to cut response
+              time by 50% and prevent screening quality issues (e.g. hallucinated job details). Built returning-employee
+              detection, handling 41,000+ candidates at 73 companies.
+            </li>
+            <li>
+              Built a unified <strong>BullMQ</strong> priority queue with global concurrency control, replacing hundreds of
+              individually tuned queues, and migrated 100+ webhooks and side effects onto it, processing 4.8M+ jobs to date.
+            </li>
+            <li>
+              Eliminated out-of-memory crashes that restarted API servers up to hourly at peak, dropping in-flight work during
+              large ATS syncs. Fixed per-page memory growth and split syncs into self-queuing paginated jobs. Migrated
+              observability to <strong>OpenTelemetry</strong> and added tooling to reduce noise, cutting alerts from dozens a day
+              to a handful.
+            </li>
+            <li>
+              Built enterprise SAML SSO with <strong>Auth0</strong> and <strong>Microsoft Entra</strong> to unblock an enterprise
+              deal, with just-in-time account provisioning and self-service setup for the ops team.
+            </li>
+            <li>
+              Owned discovery and development of several net-new products including a job board hosting service (now serving
+              96 company job boards) and an integrated analytics dashboard, each with <strong>React</strong> frontends I designed
+              and built, contributing to $1M+ in ARR growth.
+            </li>
           </ul>
         </div>
         <div className={resumeSectionStyles.subsection}>
           <div className={resumeSectionStyles.subsection_title}>
-            <h3>Software Engineer I</h3>
-            <p>PMG Worldwide</p>
+            <h3>Software Engineer</h3>
+            <p><Link href="https://pmg.com">PMG Worldwide</Link></p>
             <div>
               <p>Dallas, TX</p>
-              <p className={resumeSectionStyles.date}>June 2023 - August 2024</p>
+              <p className={resumeSectionStyles.date}>June 2023 - October 2025</p>
             </div>
           </div>
           <ul>
-            <li>Owned the research, growth, and development of a client-facing tool written in <strong>Python</strong>, currently installed
-              across 50+ client marketing teams and used over 200 times per month.</li>
-            <li>Contributed both front-end and back-end development expertise to a full-stack application built on <strong>React</strong>
-              and <strong>Django</strong>, creating over 30% greater return on ad spend for client teams who utilize it.</li>
-            <li>Prototyped and developed a net-new context-aware generative ad copy tool built on <strong>Vertex AI</strong> and
-              <strong>Python</strong>, allowing client teams to quickly respond to market and trend changes.</li>
+            <li>
+              Architected the <strong>AWS</strong> infrastructure for a Slack-integrated and <strong>RAG</strong>-powered chatbot,
+              delivering context-aware answers to 10+ channel advertising teams and supporting dozens of concurrent users.
+            </li>
+            <li>
+              Led an engineering team in the redesign of our legacy sitelink ad management tool, reducing asset upload times by
+              over 70% and unlocking cross-platform updates through the <strong>Google Ads</strong> and <strong>Microsoft Ads</strong> APIs.
+            </li>
+            <li>
+              Built a full stack search query ads reporting tool in <strong>Python</strong> and <strong>AWS</strong> that started as
+              a side project for one team before growing into management-required tooling across 80+ client teams, saving 160+
+              hours each month agency-wide.
+            </li>
+            <li>
+              Implemented ad templating features across the <strong>Django</strong> backend and <strong>React</strong> frontend of a
+              dynamic social ad tool that generated over $1M in revenue and 30%+ ROAS improvement for clients.
+            </li>
           </ul>
         </div>
         <div className={resumeSectionStyles.subsection}>
           <div className={resumeSectionStyles.subsection_title}>
-            <h3>Program Management and Operations Support Intern</h3>
-            <p>Information Trust Institute, UIUC</p>
+            <h3>Systems and Operations Intern</h3>
+            <p>Information Trust Institute, University of Illinois</p>
             <div>
               <p>Urbana, IL</p>
               <p className={resumeSectionStyles.date}>June 2022 - May 2023</p>
@@ -92,16 +125,13 @@ export default function Resume() {
           </div>
           <ul>
             <li>
-              Led the development of a net-new internal <strong>Python</strong> utility designed to sync Active Directory data across
-              multiple platforms, deployed on-premises with <strong>Docker</strong>.
+              Developed an internal <strong>Python</strong> utility to sync Active Directory data to a self-hosted GitLab instance,
+              ensuring proper repository access for 50+ users, deployed on-premises with <strong>Docker</strong>.
             </li>
             <li>
-              Configured and maintained a network of 15+ <strong>Ubuntu</strong> systems used for the <Link href="https://www.energy.gov/ceser/liberty-eclipse">Liberty Eclipse</Link> project, a
-              federal-level cybersecurity training program. Once deployed, remotely managed and monitored this network using <strong>Ansible</strong>, <strong>Grafana</strong>, and <strong>Loki</strong>.
-            </li>
-            <li>
-              Authored <Link href="https://github.com/rgildiaz/ITI">comprehensive technical documentation</Link> for previously opaque processes, ensuring easier
-              onboarding and reference for future projects.
+              Configured and maintained a network of 15+ <strong>Ubuntu</strong> systems for
+              the <Link href="https://www.energy.gov/ceser/liberty-eclipse">Liberty Eclipse</Link> project (Dept. of Energy), and
+              managed it remotely with <strong>Ansible</strong>, <strong>Grafana</strong>, and <strong>Loki</strong>.
             </li>
           </ul>
         </div>
