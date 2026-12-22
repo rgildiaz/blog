@@ -1,7 +1,7 @@
 .title_block {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: left;
     margin-bottom: 1rem;
     padding-bottom: 1rem;
     border-bottom: 1px solid black;
