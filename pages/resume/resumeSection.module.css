@@ -8,9 +8,25 @@
     width: 100%;
 }
 
-.title_block h1 {
+.title {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.title h1 {
     margin: 0;
     padding: 0;
+}
+
+.title a {
+    font-style: italic;
+}
+
+.title a:hover {
+    text-decoration: underline;
+    text-decoration-style: wavy;
 }
 
 .date {
